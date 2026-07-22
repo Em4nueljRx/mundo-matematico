@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¡A Jugar! - Desafío Matemático</title>
+    <link rel="stylesheet" href="juego-styles.css">
+</head>
+<body>
+
+    <header class="juego-header">
+        <h1>Desafío de Operaciones 🚀</h1>
+        <div class="barra-estado">
+            <div class="estado-item">⏱️ Tiempo: <span id="cronometro">00:00</span></div>
+            <div class="estado-item">✅ Aciertos: <span id="aciertos">0</span></div>
+            <div class="estado-item">❌ Fallos: <span id="fallos">0</span></div>
+            <div class="estado-item">📋 Pregunta: <span id="num-pregunta">1</span>/50</div>
+        </div>
+    </header>
+
+    <main class="juego-container">
+        
+        <section id="zona-juego" class="tarjeta-juego">
+            <h2 id="enunciado-pregunta">Cargando pregunta...</h2>
+            
+            <div class="zona-respuesta">
+                <input type="number" id="respuesta-usuario" placeholder="Escribe tu respuesta aquí" autofocus>
+                <button id="btn-enviar">Enviar Respuesta ➡️</button>
+            </div>
+            <p id="mensaje-retroalimentacion" class="oculto"></p>
+        </section>
+
+        <section id="zona-resultados" class="tarjeta-juego oculto">
+            <h2>🏆 ¡Desafío Terminado! 🏆</h2>
+            <p class="resultado-resumen">Has completado las 50 preguntas. Aquí tienes tu reporte de rendimiento:</p>
+            
+            <div class="tabla-resultados">
+                <p>✨ Respuestas Correctas: <strong id="total-aciertos" class="texto-verde">0</strong></p>
+                <p>💥 Respuestas Incorrectas: <strong id="total-fallos" class="texto-rojo">0</strong></p>
+                <p>⏳ Tiempo Total: <strong id="total-tiempo">00:00</strong></p>
+            </div>
+
+            <button id="btn-reiniciar" onclick="window.location.href='index.html'">Volver al Inicio 🏠</button>
+        </section>
+
+    </main>
+
+    <script src="juego-script.js"></script>
+</body>
+</html>

@@ -1,0 +1,205 @@
+/* --- CONFIGURACIÓN GENERAL --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Asegura que el padding no altere el tamaño total de los elementos */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Tipografía limpia y legible */
+}
+
+body {
+    background-color: #f0f4f8; /* Color de fondo suave para que no canse la vista */
+    color: #333;
+    line-height: 1.6;
+}
+
+/* --- ENCABEZADO --- */
+header {
+    background: linear-gradient(135deg, #1e3c72, #2a5298); /* Degradado azul institucional */
+    color: white;
+    text-align: center;
+    padding: 2.5rem 1rem;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.subtitle {
+    font-size: 1.2rem;
+    opacity: 0.9;
+}
+
+/* --- INTRODUCCIÓN --- */
+.intro-section {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 1.5rem;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    text-align: center;
+}
+
+.intro-section h2 {
+    color: #2a5298;
+    margin-bottom: 1rem;
+}
+
+/* --- DISPOSICIÓN EN BLOQUES (GRID/MATRIZ) --- */
+.grid-operaciones {
+    display: grid;
+    /* Crea columnas automáticas adaptables: mínimo 250px de ancho cada una */
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
+    gap: 1.5rem; /* Espacio entre los bloques */
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+/* Estilo general para cada tarjeta de operación */
+.tarjeta-operacion {
+    background-color: white;
+    padding: 1.5rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease; /* Efecto suave al pasar el mouse */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; /* Alinea el contenido arriba y los links abajo */
+}
+
+/* Efecto visual cuando el estudiante pasa el cursor sobre la tarjeta */
+.tarjeta-operacion:hover {
+    transform: translateY(-5px);
+}
+
+.tarjeta-operacion h3 {
+    margin-bottom: 0.8rem;
+    color: #1e3c72;
+}
+
+.descripcion {
+    font-size: 0.95rem;
+    color: #555;
+    margin-bottom: 1rem;
+}
+
+.ejemplo {
+    background-color: #eef2f7;
+    padding: 0.5rem;
+    border-radius: 6px;
+    font-size: 1rem;
+    margin-bottom: 1.5rem;
+    border-left: 4px solid #2a5298;
+}
+
+/* --- ENLACES DE VIDEO E IMAGEN --- */
+.recursos {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.link-recurso {
+    display: inline-block;
+    text-decoration: none;
+    color: #2a5298;
+    font-size: 0.9rem;
+    font-weight: bold;
+    padding: 0.3rem 0;
+}
+
+.link-recurso:hover {
+    color: #ff6b6b; /* Cambia a color llamativo al pasar el cursor */
+}
+
+/* --- SECCIÓN DEL BOTÓN FINAL --- */
+.seccion-accion {
+    text-align: center;
+    margin: 3rem 0;
+}
+
+.boton-jugar {
+    background-color: #ff6b6b; /* Color coral alegre y llamativo */
+    color: white;
+    border: none;
+    padding: 1rem 2.5rem;
+    font-size: 1.3rem;
+    font-weight: bold;
+    border-radius: 50px; /* Bordes completamente redondeados */
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(255, 107, 107, 0.4);
+    transition: all 0.2s ease;
+}
+
+.boton-jugar:hover {
+    background-color: #fa5252;
+    transform: scale(1.05); /* Agranda el botón ligeramente al pasar el mouse */
+}
+
+/* --- PIE DE PÁGINA --- */
+footer {
+    text-align: center;
+    padding: 1.5rem;
+    background-color: #222;
+    color: #aaa;
+    font-size: 0.9rem;
+    margin-top: 2rem;
+}
+
+/* --- CONTENEDORES MULTIMEDIA INCRUSTADOS --- */
+
+/* Contenedor general que agrupa el video y la imagen dentro de la tarjeta */
+.multimedia-container {
+    display: flex;
+    flex-direction: column; /* Coloca el video arriba y la imagen abajo */
+    gap: 1rem; /* Deja un espacio de separación limpio entre ambos */
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid #e2e8f0; /* Una línea sutil divisoria superior */
+}
+
+/* Estilo para los títulos pequeños encima del video e imagen */
+.etiqueta-recurso {
+    font-size: 0.85rem;
+    font-weight: bold;
+    color: #64748b;
+    margin-bottom: 0.3rem;
+    text-transform: uppercase; /* Pone el texto en mayúsculas pequeñas */
+}
+
+/* Control total de la etiqueta de video nativa */
+.recuadro-video video {
+    width: 100%; /* Se adapta al ancho disponible de la tarjeta */
+    height: auto; /* Mantiene la proporción original del video sin deformarlo */
+    border-radius: 8px; /* Bordes redondeados para un look moderno */
+    background-color: #000; /* Fondo negro mientras el video carga */
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Control total de las imágenes incrustadas */
+.recuadro-imagen img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    border: 1px solid #cbd5e1;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    display: block;
+}
+
+/* Ajuste final al grid: subimos el tamaño mínimo a 350px */
+/* Esto garantiza que al tener videos e imágenes, las tarjetas tengan suficiente espacio horizontal */
+.grid-operaciones {
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+}
+
+/* Control total de los reproductores de YouTube incrustados */
+.recuadro-video iframe {
+    width: 100%; /* El video ocupará todo el ancho disponible de la tarjeta */
+    aspect-ratio: 16 / 9; /* Mantiene la proporción panorámica estándar de YouTube automáticamente */
+    border: none; /* Elimina el borde gris por defecto que traen los iframes */
+    border-radius: 8px; /* Redondea las esquinas del reproductor de YouTube */
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
